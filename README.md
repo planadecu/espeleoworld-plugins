@@ -1,5 +1,7 @@
 # EspeleoWorld MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-planadecu-espeleoworld-plugins-2a512904/badge.svg)](https://www.tensorblock.co/mcp/servers/github-planadecu-espeleoworld-plugins-2a512904)
+
 Search the [EspeleoWorld catalogue](https://espeleoworld.com/) for European caves and shafts. Compare recorded depths and lengths, browse photographs and topographic surveys, and trace the history of exploration.
 
 ## Connect
