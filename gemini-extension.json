@@ -1,0 +1,6 @@
+{
+  "name": "espeleoworld",
+  "version": "1.0.0",
+  "description": "Find European cave records, photographs, surveys and regional rankings.",
+  "mcpServers": {"espeleoworld": {"httpUrl": "https://espeleoworld.com/mcp"}}
+}

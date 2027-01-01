@@ -1,0 +1,9 @@
+{
+  "name": "espeleoworld",
+  "version": "1.0.0",
+  "description": "Explore European caves, compare depths and lengths, and browse photos, surveys and exploration history.",
+  "author": {"name": "Jordi Planadecursach", "url": "https://espeleoworld.com"},
+  "homepage": "https://espeleoworld.com/",
+  "repository": "https://github.com/planadecu/espeleoworld-plugins",
+  "keywords": ["caves", "speleology", "geography", "surveys", "caving"]
+}
